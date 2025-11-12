@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-image: url("img/backpack-mountain.webp");
+    background-position: center;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+h1 {
+    display: flex;
+    font-family: 'Open Sans';
+    color: white;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 72px;
+
+}
+
+h2 {
+    font-family: 'Shadows Into Light', cursive;
+    color: white;
+}
+
+
+body {
+    background-color: rgba(0, 0, 0, 0.774);
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav {
+    height: auto;
+}
+
+.hero__introduction {
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 24px;
+}
+
+a.menu {
+    color: white;
+    margin: 20px;
+    padding: 10px;
+    text-decoration: none;
+}
+
+a.menu:hover {
+    text-decoration: none;
+    color: mediumturquoise;
+
+
+}
+
+.arrow_container {
+    display: flex;
+    color: white;
+    font-size: 30px;
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: column;
+
+}
+
+.arrow_down {
+    height: 50px;
+    margin: 20px;
+
+
+}
+
+.image-firstpplan {
+    display: flex;
+    height: 100vh;
+    width: 190vh;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.welcome {
+    display: flex;
+    background-color: #0F4C81;
+    height: 80vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.welcome___title {
+    margin: 20px;
+
+}
+
+.welcome__description {
+    color: white;
+    font-size: 1.1rem;
+    text-align: center;
+    width: 50%;
+}
+
+
+.logo {
+    display: flex;
+    justify-content: center;
+    height: 50px;
+    width: 20%;
+    margin: 20px;
+}
+
+.countries {
+    display: flex;
+    height: 120vh;
+}
+
+
+.countries__container {
+    display: flex;
+    background-color: #042746;
+    flex-direction: column;
+}
+
+.countries__content-description {
+    color: white;
+    width: 50%;
+    text-align: center;
+}
+
+hr {
+    margin: 15px;
+    width: 84vh;
+}
+
+.img_australie {
+    display: flex;
+    width: 30%;
+
+
+}
+
+.img_calédonie {
+    display: flex;
+    width: 30%;
+
+
+
+}
+
+
+.img_japon {
+    display: flex;
+    width: 30%;
+
+
+}
+
+
+.countries__content {
+    display: flex;
+    align-items: center;
+
+
+}
+
+.countries__text {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.footer__page {
+    height: 30vh;
+    background-color: #0F4C81 ;
+
+}
+.footer {
+    background-color: #0a4e83;
+    color: white;
+    padding: 2rem 4rem;
+    font-family: 'Arial', sans-serif;
+}
+
+.footer_content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 1rem;
+    position: relative;
+}
+
+.footer_section_contact h3 {
+    font-family: 'Shadows Into Light', cursive;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: none;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    transition: transform 0.2s;
+}
+
+.social-icons a:hover {
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 1rem;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.back-to-top {
+    position: absolute;
+    right: 4rem;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.8rem;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.back-to-top:hover {
+    transform: translateY(-3px);
+    color: white;
+}
+
+.countries__text h2::before{
+    font-family: "Font Awesome 5 Free";
+    content: "\f3c5";
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
+}
+
